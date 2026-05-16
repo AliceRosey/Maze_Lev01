@@ -3,6 +3,8 @@
 A 2D maze escape game built with Python and Pygame featuring tile-based movement, collision detection, and multi-level gameplay.
 
 ---
+## Gameplay
+<img width="696" height="690" alt="gameplay" src="https://github.com/user-attachments/assets/a8e627a8-058b-4c4c-ab80-cbeec2d1a07c" />
 
 ## Features
 
